@@ -1,0 +1,218 @@
+[
+{
+  "directory": "/Users/deepfine/C++Project/Bowling_from_scratch/build",
+  "command": "/usr/bin/clang++  -I/Users/deepfine/C++Project/Bowling_from_scratch/src -F/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -o CMakeFiles/BowlingGame.dir/src/main.cpp.o -c /Users/deepfine/C++Project/Bowling_from_scratch/src/main.cpp",
+  "file": "/Users/deepfine/C++Project/Bowling_from_scratch/src/main.cpp",
+  "output": "CMakeFiles/BowlingGame.dir/src/main.cpp.o"
+},
+{
+  "directory": "/Users/deepfine/C++Project/Bowling_from_scratch/build",
+  "command": "/usr/bin/clang++  -I/Users/deepfine/C++Project/Bowling_from_scratch/src -F/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -o CMakeFiles/BowlingGame.dir/src/app/Application.cpp.o -c /Users/deepfine/C++Project/Bowling_from_scratch/src/app/Application.cpp",
+  "file": "/Users/deepfine/C++Project/Bowling_from_scratch/src/app/Application.cpp",
+  "output": "CMakeFiles/BowlingGame.dir/src/app/Application.cpp.o"
+},
+{
+  "directory": "/Users/deepfine/C++Project/Bowling_from_scratch/build",
+  "command": "/usr/bin/clang++  -I/Users/deepfine/C++Project/Bowling_from_scratch/src -F/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -o CMakeFiles/BowlingGame.dir/src/app/DemoApp.cpp.o -c /Users/deepfine/C++Project/Bowling_from_scratch/src/app/DemoApp.cpp",
+  "file": "/Users/deepfine/C++Project/Bowling_from_scratch/src/app/DemoApp.cpp",
+  "output": "CMakeFiles/BowlingGame.dir/src/app/DemoApp.cpp.o"
+},
+{
+  "directory": "/Users/deepfine/C++Project/Bowling_from_scratch/build",
+  "command": "/usr/bin/clang++  -I/Users/deepfine/C++Project/Bowling_from_scratch/src -F/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -o CMakeFiles/BowlingGame.dir/src/app/BowlingApp.cpp.o -c /Users/deepfine/C++Project/Bowling_from_scratch/src/app/BowlingApp.cpp",
+  "file": "/Users/deepfine/C++Project/Bowling_from_scratch/src/app/BowlingApp.cpp",
+  "output": "CMakeFiles/BowlingGame.dir/src/app/BowlingApp.cpp.o"
+},
+{
+  "directory": "/Users/deepfine/C++Project/Bowling_from_scratch/build",
+  "command": "/usr/bin/clang++  -I/Users/deepfine/C++Project/Bowling_from_scratch/src -F/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -o CMakeFiles/BowlingGame.dir/src/app/GameLoop.cpp.o -c /Users/deepfine/C++Project/Bowling_from_scratch/src/app/GameLoop.cpp",
+  "file": "/Users/deepfine/C++Project/Bowling_from_scratch/src/app/GameLoop.cpp",
+  "output": "CMakeFiles/BowlingGame.dir/src/app/GameLoop.cpp.o"
+},
+{
+  "directory": "/Users/deepfine/C++Project/Bowling_from_scratch/build",
+  "command": "/usr/bin/clang++  -I/Users/deepfine/C++Project/Bowling_from_scratch/src -F/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -o CMakeFiles/BowlingGame.dir/src/core/Time.cpp.o -c /Users/deepfine/C++Project/Bowling_from_scratch/src/core/Time.cpp",
+  "file": "/Users/deepfine/C++Project/Bowling_from_scratch/src/core/Time.cpp",
+  "output": "CMakeFiles/BowlingGame.dir/src/core/Time.cpp.o"
+},
+{
+  "directory": "/Users/deepfine/C++Project/Bowling_from_scratch/build",
+  "command": "/usr/bin/clang++  -I/Users/deepfine/C++Project/Bowling_from_scratch/src -F/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -o CMakeFiles/BowlingGame.dir/src/core/Path.cpp.o -c /Users/deepfine/C++Project/Bowling_from_scratch/src/core/Path.cpp",
+  "file": "/Users/deepfine/C++Project/Bowling_from_scratch/src/core/Path.cpp",
+  "output": "CMakeFiles/BowlingGame.dir/src/core/Path.cpp.o"
+},
+{
+  "directory": "/Users/deepfine/C++Project/Bowling_from_scratch/build",
+  "command": "/usr/bin/clang++  -I/Users/deepfine/C++Project/Bowling_from_scratch/src -F/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -o CMakeFiles/BowlingGame.dir/src/input/InputManager.cpp.o -c /Users/deepfine/C++Project/Bowling_from_scratch/src/input/InputManager.cpp",
+  "file": "/Users/deepfine/C++Project/Bowling_from_scratch/src/input/InputManager.cpp",
+  "output": "CMakeFiles/BowlingGame.dir/src/input/InputManager.cpp.o"
+},
+{
+  "directory": "/Users/deepfine/C++Project/Bowling_from_scratch/build",
+  "command": "/usr/bin/clang++  -I/Users/deepfine/C++Project/Bowling_from_scratch/src -F/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -o CMakeFiles/BowlingGame.dir/src/renderer/Framebuffer.cpp.o -c /Users/deepfine/C++Project/Bowling_from_scratch/src/renderer/Framebuffer.cpp",
+  "file": "/Users/deepfine/C++Project/Bowling_from_scratch/src/renderer/Framebuffer.cpp",
+  "output": "CMakeFiles/BowlingGame.dir/src/renderer/Framebuffer.cpp.o"
+},
+{
+  "directory": "/Users/deepfine/C++Project/Bowling_from_scratch/build",
+  "command": "/usr/bin/clang++  -I/Users/deepfine/C++Project/Bowling_from_scratch/src -F/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -o CMakeFiles/BowlingGame.dir/src/renderer/Rasterizer.cpp.o -c /Users/deepfine/C++Project/Bowling_from_scratch/src/renderer/Rasterizer.cpp",
+  "file": "/Users/deepfine/C++Project/Bowling_from_scratch/src/renderer/Rasterizer.cpp",
+  "output": "CMakeFiles/BowlingGame.dir/src/renderer/Rasterizer.cpp.o"
+},
+{
+  "directory": "/Users/deepfine/C++Project/Bowling_from_scratch/build",
+  "command": "/usr/bin/clang++  -I/Users/deepfine/C++Project/Bowling_from_scratch/src -F/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -o CMakeFiles/BowlingGame.dir/src/renderer/Pipeline.cpp.o -c /Users/deepfine/C++Project/Bowling_from_scratch/src/renderer/Pipeline.cpp",
+  "file": "/Users/deepfine/C++Project/Bowling_from_scratch/src/renderer/Pipeline.cpp",
+  "output": "CMakeFiles/BowlingGame.dir/src/renderer/Pipeline.cpp.o"
+},
+{
+  "directory": "/Users/deepfine/C++Project/Bowling_from_scratch/build",
+  "command": "/usr/bin/clang++  -I/Users/deepfine/C++Project/Bowling_from_scratch/src -F/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -o CMakeFiles/BowlingGame.dir/src/renderer/ShadowMap.cpp.o -c /Users/deepfine/C++Project/Bowling_from_scratch/src/renderer/ShadowMap.cpp",
+  "file": "/Users/deepfine/C++Project/Bowling_from_scratch/src/renderer/ShadowMap.cpp",
+  "output": "CMakeFiles/BowlingGame.dir/src/renderer/ShadowMap.cpp.o"
+},
+{
+  "directory": "/Users/deepfine/C++Project/Bowling_from_scratch/build",
+  "command": "/usr/bin/clang++  -I/Users/deepfine/C++Project/Bowling_from_scratch/src -F/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -o CMakeFiles/BowlingGame.dir/src/renderer/ShadowPass.cpp.o -c /Users/deepfine/C++Project/Bowling_from_scratch/src/renderer/ShadowPass.cpp",
+  "file": "/Users/deepfine/C++Project/Bowling_from_scratch/src/renderer/ShadowPass.cpp",
+  "output": "CMakeFiles/BowlingGame.dir/src/renderer/ShadowPass.cpp.o"
+},
+{
+  "directory": "/Users/deepfine/C++Project/Bowling_from_scratch/build",
+  "command": "/usr/bin/clang++  -I/Users/deepfine/C++Project/Bowling_from_scratch/src -F/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -o CMakeFiles/BowlingGame.dir/src/renderer/OITBuffer.cpp.o -c /Users/deepfine/C++Project/Bowling_from_scratch/src/renderer/OITBuffer.cpp",
+  "file": "/Users/deepfine/C++Project/Bowling_from_scratch/src/renderer/OITBuffer.cpp",
+  "output": "CMakeFiles/BowlingGame.dir/src/renderer/OITBuffer.cpp.o"
+},
+{
+  "directory": "/Users/deepfine/C++Project/Bowling_from_scratch/build",
+  "command": "/usr/bin/clang++  -I/Users/deepfine/C++Project/Bowling_from_scratch/src -F/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -o CMakeFiles/BowlingGame.dir/src/renderer/Renderer.cpp.o -c /Users/deepfine/C++Project/Bowling_from_scratch/src/renderer/Renderer.cpp",
+  "file": "/Users/deepfine/C++Project/Bowling_from_scratch/src/renderer/Renderer.cpp",
+  "output": "CMakeFiles/BowlingGame.dir/src/renderer/Renderer.cpp.o"
+},
+{
+  "directory": "/Users/deepfine/C++Project/Bowling_from_scratch/build",
+  "command": "/usr/bin/clang++  -I/Users/deepfine/C++Project/Bowling_from_scratch/src -F/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -o CMakeFiles/BowlingGame.dir/src/renderer/gl/GLRenderer.cpp.o -c /Users/deepfine/C++Project/Bowling_from_scratch/src/renderer/gl/GLRenderer.cpp",
+  "file": "/Users/deepfine/C++Project/Bowling_from_scratch/src/renderer/gl/GLRenderer.cpp",
+  "output": "CMakeFiles/BowlingGame.dir/src/renderer/gl/GLRenderer.cpp.o"
+},
+{
+  "directory": "/Users/deepfine/C++Project/Bowling_from_scratch/build",
+  "command": "/usr/bin/clang++  -I/Users/deepfine/C++Project/Bowling_from_scratch/src -F/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -o CMakeFiles/BowlingGame.dir/src/renderer/gl/GLShader.cpp.o -c /Users/deepfine/C++Project/Bowling_from_scratch/src/renderer/gl/GLShader.cpp",
+  "file": "/Users/deepfine/C++Project/Bowling_from_scratch/src/renderer/gl/GLShader.cpp",
+  "output": "CMakeFiles/BowlingGame.dir/src/renderer/gl/GLShader.cpp.o"
+},
+{
+  "directory": "/Users/deepfine/C++Project/Bowling_from_scratch/build",
+  "command": "/usr/bin/clang++  -I/Users/deepfine/C++Project/Bowling_from_scratch/src -F/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -o CMakeFiles/BowlingGame.dir/src/renderer/gl/GLMesh.cpp.o -c /Users/deepfine/C++Project/Bowling_from_scratch/src/renderer/gl/GLMesh.cpp",
+  "file": "/Users/deepfine/C++Project/Bowling_from_scratch/src/renderer/gl/GLMesh.cpp",
+  "output": "CMakeFiles/BowlingGame.dir/src/renderer/gl/GLMesh.cpp.o"
+},
+{
+  "directory": "/Users/deepfine/C++Project/Bowling_from_scratch/build",
+  "command": "/usr/bin/clang++  -I/Users/deepfine/C++Project/Bowling_from_scratch/src -F/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -o CMakeFiles/BowlingGame.dir/src/renderer/shaders/PhongShader.cpp.o -c /Users/deepfine/C++Project/Bowling_from_scratch/src/renderer/shaders/PhongShader.cpp",
+  "file": "/Users/deepfine/C++Project/Bowling_from_scratch/src/renderer/shaders/PhongShader.cpp",
+  "output": "CMakeFiles/BowlingGame.dir/src/renderer/shaders/PhongShader.cpp.o"
+},
+{
+  "directory": "/Users/deepfine/C++Project/Bowling_from_scratch/build",
+  "command": "/usr/bin/clang++  -I/Users/deepfine/C++Project/Bowling_from_scratch/src -F/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -o CMakeFiles/BowlingGame.dir/src/renderer/shaders/ShadowShader.cpp.o -c /Users/deepfine/C++Project/Bowling_from_scratch/src/renderer/shaders/ShadowShader.cpp",
+  "file": "/Users/deepfine/C++Project/Bowling_from_scratch/src/renderer/shaders/ShadowShader.cpp",
+  "output": "CMakeFiles/BowlingGame.dir/src/renderer/shaders/ShadowShader.cpp.o"
+},
+{
+  "directory": "/Users/deepfine/C++Project/Bowling_from_scratch/build",
+  "command": "/usr/bin/clang++  -I/Users/deepfine/C++Project/Bowling_from_scratch/src -F/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -o CMakeFiles/BowlingGame.dir/src/renderer/shaders/TransparentShader.cpp.o -c /Users/deepfine/C++Project/Bowling_from_scratch/src/renderer/shaders/TransparentShader.cpp",
+  "file": "/Users/deepfine/C++Project/Bowling_from_scratch/src/renderer/shaders/TransparentShader.cpp",
+  "output": "CMakeFiles/BowlingGame.dir/src/renderer/shaders/TransparentShader.cpp.o"
+},
+{
+  "directory": "/Users/deepfine/C++Project/Bowling_from_scratch/build",
+  "command": "/usr/bin/clang++  -I/Users/deepfine/C++Project/Bowling_from_scratch/src -F/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -o CMakeFiles/BowlingGame.dir/src/resource/AssetManager.cpp.o -c /Users/deepfine/C++Project/Bowling_from_scratch/src/resource/AssetManager.cpp",
+  "file": "/Users/deepfine/C++Project/Bowling_from_scratch/src/resource/AssetManager.cpp",
+  "output": "CMakeFiles/BowlingGame.dir/src/resource/AssetManager.cpp.o"
+},
+{
+  "directory": "/Users/deepfine/C++Project/Bowling_from_scratch/build",
+  "command": "/usr/bin/clang++  -I/Users/deepfine/C++Project/Bowling_from_scratch/src -F/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -o CMakeFiles/BowlingGame.dir/src/resource/MeshGenerator.cpp.o -c /Users/deepfine/C++Project/Bowling_from_scratch/src/resource/MeshGenerator.cpp",
+  "file": "/Users/deepfine/C++Project/Bowling_from_scratch/src/resource/MeshGenerator.cpp",
+  "output": "CMakeFiles/BowlingGame.dir/src/resource/MeshGenerator.cpp.o"
+},
+{
+  "directory": "/Users/deepfine/C++Project/Bowling_from_scratch/build",
+  "command": "/usr/bin/clang++  -I/Users/deepfine/C++Project/Bowling_from_scratch/src -F/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -o CMakeFiles/BowlingGame.dir/src/resource/ObjLoader.cpp.o -c /Users/deepfine/C++Project/Bowling_from_scratch/src/resource/ObjLoader.cpp",
+  "file": "/Users/deepfine/C++Project/Bowling_from_scratch/src/resource/ObjLoader.cpp",
+  "output": "CMakeFiles/BowlingGame.dir/src/resource/ObjLoader.cpp.o"
+},
+{
+  "directory": "/Users/deepfine/C++Project/Bowling_from_scratch/build",
+  "command": "/usr/bin/clang++  -I/Users/deepfine/C++Project/Bowling_from_scratch/src -F/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -o CMakeFiles/BowlingGame.dir/src/resource/Texture.cpp.o -c /Users/deepfine/C++Project/Bowling_from_scratch/src/resource/Texture.cpp",
+  "file": "/Users/deepfine/C++Project/Bowling_from_scratch/src/resource/Texture.cpp",
+  "output": "CMakeFiles/BowlingGame.dir/src/resource/Texture.cpp.o"
+},
+{
+  "directory": "/Users/deepfine/C++Project/Bowling_from_scratch/build",
+  "command": "/usr/bin/clang++  -I/Users/deepfine/C++Project/Bowling_from_scratch/src -F/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -o CMakeFiles/BowlingGame.dir/src/scene/CameraController.cpp.o -c /Users/deepfine/C++Project/Bowling_from_scratch/src/scene/CameraController.cpp",
+  "file": "/Users/deepfine/C++Project/Bowling_from_scratch/src/scene/CameraController.cpp",
+  "output": "CMakeFiles/BowlingGame.dir/src/scene/CameraController.cpp.o"
+},
+{
+  "directory": "/Users/deepfine/C++Project/Bowling_from_scratch/build",
+  "command": "/usr/bin/clang++  -I/Users/deepfine/C++Project/Bowling_from_scratch/src -F/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -o CMakeFiles/BowlingGame.dir/src/scene/Scene.cpp.o -c /Users/deepfine/C++Project/Bowling_from_scratch/src/scene/Scene.cpp",
+  "file": "/Users/deepfine/C++Project/Bowling_from_scratch/src/scene/Scene.cpp",
+  "output": "CMakeFiles/BowlingGame.dir/src/scene/Scene.cpp.o"
+},
+{
+  "directory": "/Users/deepfine/C++Project/Bowling_from_scratch/build",
+  "command": "/usr/bin/clang++  -I/Users/deepfine/C++Project/Bowling_from_scratch/src -F/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -o CMakeFiles/BowlingGame.dir/src/scene/Transform.cpp.o -c /Users/deepfine/C++Project/Bowling_from_scratch/src/scene/Transform.cpp",
+  "file": "/Users/deepfine/C++Project/Bowling_from_scratch/src/scene/Transform.cpp",
+  "output": "CMakeFiles/BowlingGame.dir/src/scene/Transform.cpp.o"
+},
+{
+  "directory": "/Users/deepfine/C++Project/Bowling_from_scratch/build",
+  "command": "/usr/bin/clang++  -I/Users/deepfine/C++Project/Bowling_from_scratch/src -F/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -o CMakeFiles/BowlingGame.dir/src/systems/InputSystem.cpp.o -c /Users/deepfine/C++Project/Bowling_from_scratch/src/systems/InputSystem.cpp",
+  "file": "/Users/deepfine/C++Project/Bowling_from_scratch/src/systems/InputSystem.cpp",
+  "output": "CMakeFiles/BowlingGame.dir/src/systems/InputSystem.cpp.o"
+},
+{
+  "directory": "/Users/deepfine/C++Project/Bowling_from_scratch/build",
+  "command": "/usr/bin/clang++  -I/Users/deepfine/C++Project/Bowling_from_scratch/src -F/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -o CMakeFiles/BowlingGame.dir/src/systems/ScriptSystem.cpp.o -c /Users/deepfine/C++Project/Bowling_from_scratch/src/systems/ScriptSystem.cpp",
+  "file": "/Users/deepfine/C++Project/Bowling_from_scratch/src/systems/ScriptSystem.cpp",
+  "output": "CMakeFiles/BowlingGame.dir/src/systems/ScriptSystem.cpp.o"
+},
+{
+  "directory": "/Users/deepfine/C++Project/Bowling_from_scratch/build",
+  "command": "/usr/bin/clang++  -I/Users/deepfine/C++Project/Bowling_from_scratch/src -F/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -o CMakeFiles/BowlingGame.dir/src/systems/TransformSystem.cpp.o -c /Users/deepfine/C++Project/Bowling_from_scratch/src/systems/TransformSystem.cpp",
+  "file": "/Users/deepfine/C++Project/Bowling_from_scratch/src/systems/TransformSystem.cpp",
+  "output": "CMakeFiles/BowlingGame.dir/src/systems/TransformSystem.cpp.o"
+},
+{
+  "directory": "/Users/deepfine/C++Project/Bowling_from_scratch/build",
+  "command": "/usr/bin/clang++  -I/Users/deepfine/C++Project/Bowling_from_scratch/src -F/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -o CMakeFiles/BowlingGame.dir/src/systems/PhysicsSystem.cpp.o -c /Users/deepfine/C++Project/Bowling_from_scratch/src/systems/PhysicsSystem.cpp",
+  "file": "/Users/deepfine/C++Project/Bowling_from_scratch/src/systems/PhysicsSystem.cpp",
+  "output": "CMakeFiles/BowlingGame.dir/src/systems/PhysicsSystem.cpp.o"
+},
+{
+  "directory": "/Users/deepfine/C++Project/Bowling_from_scratch/build",
+  "command": "/usr/bin/clang++  -I/Users/deepfine/C++Project/Bowling_from_scratch/src -F/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -o CMakeFiles/BowlingGame.dir/src/systems/CollisionSystem.cpp.o -c /Users/deepfine/C++Project/Bowling_from_scratch/src/systems/CollisionSystem.cpp",
+  "file": "/Users/deepfine/C++Project/Bowling_from_scratch/src/systems/CollisionSystem.cpp",
+  "output": "CMakeFiles/BowlingGame.dir/src/systems/CollisionSystem.cpp.o"
+},
+{
+  "directory": "/Users/deepfine/C++Project/Bowling_from_scratch/build",
+  "command": "/usr/bin/clang++  -I/Users/deepfine/C++Project/Bowling_from_scratch/src -F/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -o CMakeFiles/BowlingGame.dir/src/systems/CameraSystem.cpp.o -c /Users/deepfine/C++Project/Bowling_from_scratch/src/systems/CameraSystem.cpp",
+  "file": "/Users/deepfine/C++Project/Bowling_from_scratch/src/systems/CameraSystem.cpp",
+  "output": "CMakeFiles/BowlingGame.dir/src/systems/CameraSystem.cpp.o"
+},
+{
+  "directory": "/Users/deepfine/C++Project/Bowling_from_scratch/build",
+  "command": "/usr/bin/clang++  -I/Users/deepfine/C++Project/Bowling_from_scratch/src -F/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -g -std=gnu++17 -arch arm64 -o CMakeFiles/BowlingGame.dir/src/systems/RenderSystem.cpp.o -c /Users/deepfine/C++Project/Bowling_from_scratch/src/systems/RenderSystem.cpp",
+  "file": "/Users/deepfine/C++Project/Bowling_from_scratch/src/systems/RenderSystem.cpp",
+  "output": "CMakeFiles/BowlingGame.dir/src/systems/RenderSystem.cpp.o"
+},
+{
+  "directory": "/Users/deepfine/C++Project/Bowling_from_scratch/build",
+  "command": "/usr/bin/clang++  -I/Users/deepfine/C++Project/Bowling_from_scratch/src -F/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks -x objective-c++ -g -std=gnu++17 -arch arm64 -x objective-c++ -o CMakeFiles/BowlingGame.dir/src/platform/MacWindow.mm.o -c /Users/deepfine/C++Project/Bowling_from_scratch/src/platform/MacWindow.mm",
+  "file": "/Users/deepfine/C++Project/Bowling_from_scratch/src/platform/MacWindow.mm",
+  "output": "CMakeFiles/BowlingGame.dir/src/platform/MacWindow.mm.o"
+}
+]
